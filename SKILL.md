@@ -74,6 +74,8 @@ description: 自主寻找值得重新体会的中文词语，每组写十篇短�
 
 ## 四、Few-shot 学习示例
 
+以下参考示例来自新世相的读者征集，版权归原权利人所有。[微信原文](https://mp.weixin.qq.com/s/k2pXorKRs9cZ-akY3B6VEQ) · [项目致谢与版权说明](README.md#原文与致谢)
+
 以下是你需要学习的参考示例。
 
 
